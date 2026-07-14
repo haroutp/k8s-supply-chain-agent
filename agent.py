@@ -18,8 +18,13 @@ import os
 import sys
 
 import anthropic
+from dotenv import load_dotenv
 
 import tools
+
+# Load a local .env (if present) into the environment, so ANTHROPIC_API_KEY can
+# live in a gitignored .env file instead of being exported by hand each session.
+load_dotenv()
 
 MODEL = "claude-opus-4-8"
 
